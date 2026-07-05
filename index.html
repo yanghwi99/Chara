@@ -386,14 +386,28 @@
 
       @media (max-width: 900px) {
         .hero-showcase-steps {
-          grid-template-columns: 1fr;
+          display: flex;
+          overflow-x: auto;
+          -webkit-overflow-scrolling: touch;
+          scroll-snap-type: x mandatory;
+          gap: 0;
+          padding: 1.5rem 0;
         }
         .hero-showcase-steps .step-item {
-          border-right: none;
-          border-bottom: 1px solid #bae6fd;
+          flex: 0 0 80%;
+          scroll-snap-align: center;
+          border-right: 1px solid #bae6fd;
+          border-bottom: none;
         }
         .hero-showcase-steps .step-item:last-child {
-          border-bottom: none;
+          border-right: none;
+        }
+        .hero-showcase-steps::-webkit-scrollbar {
+          display: none;
+        }
+        .hero-showcase-steps {
+          -ms-overflow-style: none;
+          scrollbar-width: none;
         }
       }
 
