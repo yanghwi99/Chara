@@ -320,10 +320,6 @@
         object-fit: cover;
         display: block;
       }
-      /* 세로(모바일) 영상은 데스크톱에서 숨김 — 모바일 breakpoint에서만 노출 */
-      .v-frame--mob {
-        display: none;
-      }
 
       /* ---------- BOTTOM CTA ---------- */
       .cta {
@@ -552,15 +548,6 @@
           border-right: none;
           box-shadow: 0 16px 36px rgba(58, 96, 150, 0.22);
         }
-        /* 모바일: 가로영상 숨기고 세로(9:16) 영상 노출 */
-        .v-frame--desk {
-          display: none;
-        }
-        .v-frame--mob {
-          display: block;
-          aspect-ratio: 9 / 16;
-          max-width: 100%;
-        }
         .cta {
           padding: 60px 20px;
         }
@@ -679,13 +666,6 @@
               autoplay muted loop playsinline preload="auto"
             ></video>
           </div>
-          <div class="v-frame v-frame--mob">
-            <video
-              src="clip1-analyze-mobile.mp4"
-              poster="clip1-mobile-poster.jpg"
-              autoplay muted loop playsinline preload="auto"
-            ></video>
-          </div>
         </div>
       </section>
 
@@ -707,13 +687,6 @@
               autoplay muted loop playsinline preload="auto"
             ></video>
           </div>
-          <div class="v-frame v-frame--mob">
-            <video
-              src="clip2-cut-mobile.mp4"
-              poster="clip2-mobile-poster.jpg"
-              autoplay muted loop playsinline preload="auto"
-            ></video>
-          </div>
         </div>
       </section>
 
@@ -732,13 +705,6 @@
             <video
               src="clip3-shorts.mp4"
               poster="clip3-poster.jpg"
-              autoplay muted loop playsinline preload="auto"
-            ></video>
-          </div>
-          <div class="v-frame v-frame--mob">
-            <video
-              src="clip3-shorts-mobile.mp4"
-              poster="clip3-mobile-poster.jpg"
               autoplay muted loop playsinline preload="auto"
             ></video>
           </div>
